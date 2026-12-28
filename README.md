@@ -1,39 +1,39 @@
-# Hi, I’m Nishita Singh
-Aspiring AI/ML engineer and MERN stack developer. I build end‑to‑end machine learning systems and production‑ready web applications—focusing on reproducible experiments, low‑latency inference, and clean, well‑documented code.
+# Nishita Singh
 
-TL;DR: I train and optimize ML models, containerize them (FastAPI/Docker), and connect them to MERN frontends for demos and deployments.
+**AI/ML Engineer in training · Research-oriented developer · B.Tech CSE '27**
 
----
+I build machine learning systems and software that make intelligent decisions more reliable, explainable, and practical. My research interests include trustworthy AI, agent evaluation, efficient inference, and AI for software engineering.
+
+[Portfolio](https://portfolio-three-eosin-re7wdd39xa.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nishitasingh30) · [Email](mailto:nishita.singh539@gmail.com)
+
+## Research & experience
+
+- **Research Intern, IIT Guwahati** (May–July 2026) — evaluated regression and anomaly-detection models on sensor telemetry and built an AWS-based ML workflow.
+- **Software Developer Intern, Curious Team Learning** (May–June 2025) — developed containerized computer-vision inference services, asynchronous processing, and FastAPI backends.
+- **Full Stack Developer Intern, Market Things** (May–June 2025) — implemented web application features, authentication, APIs, and database integration.
 
 ## Selected projects
-- Smart‑Face2Avatar — PyTorch, TorchScript, FastAPI, Docker · p95 latency 120 ms ·
-- Robust Fake‑News Classifier — DeBERTa, SHAP, reproducible experiments · 
-- MLOps Pipeline — Airflow, MLflow, automated retrain + drift detection · 
 
----
+| Project | What it explores |
+| --- | --- |
+| [FixAI Guardian](https://github.com/nishita339/FixAI-Project) | Infrastructure failure prediction, explainable anomaly diagnosis, and permission-aware recovery. |
+| [State-Aware Durable Runtime (SADR)](https://github.com/nishita339/State-Aware-Runtime) | A research prototype for long-horizon agent reliability, external state management, behavior checks, and recovery. |
+| [Repair Desk](https://github.com/nishita339/shramii-voice-agent) | Hindi/English/Hinglish repair-visit simulation using LangGraph, local Qwen, PostgreSQL, MongoDB, and evidence-based routing. Includes documented test runs and limitations. |
+| [AU-Setu](https://github.com/nishita339/au-setu-au-bank) | AUreka hackathon prototype for multilingual, citation-grounded banking information retrieval, with read-only safety controls and evaluation. |
+| [Amazon ML Challenge 2026](https://github.com/nishita339/amazon-ml-challenge-2026) | Multilingual business entity resolution using efficient candidate generation, text normalization, and precision-oriented matching. |
+| [Buy or Wait?](https://github.com/nishita339/buy-or-wait-financial-agent) | A deterministic financial decision-agent prototype built for HackerRank Orchestrate, combining cash-flow projections and solvency checks. |
 
-## Core skills
-- AI / Machine Learning: Python, PyTorch, TensorFlow, scikit-learn, Hugging Face (Transformers), NLP, Computer Vision  
-- Model optimization & deployment: TorchScript, ONNX, quantization, FastAPI, TorchServe  
-- MERN stack: MongoDB, Express, React, Node.js, REST APIs  
-- MLOps & DevOps: Docker, MLflow, Airflow, GitHub Actions, basic Kubernetes  
-- Data & tooling: Pandas, NumPy, SQL, Redis, Git, Linux
+## Technical skills
 
----
+- **ML & data:** Python, scikit-learn, PyTorch, TensorFlow, XGBoost, Pandas, NumPy, SHAP
+- **AI systems:** NLP, computer vision, retrieval, LLM/agent experimentation, model evaluation
+- **Engineering:** FastAPI, REST APIs, Docker, Git, Linux, AWS, PostgreSQL, MongoDB, Redis
+- **Full stack:** React, TypeScript, Node.js, Express
 
-## Current focus
-- Advanced deep learning (transfer learning, model optimization)  
-- Productionizing ML: monitoring, CI/CD and model registries  
-- Scalable MERN backends and deployable demos
+## Current research interests
 
----
+Trustworthy and efficient AI · LLM and agent reliability · ML-based anomaly detection · Execution-verified bug localization and repair
 
-## Looking to collaborate on
-Open to internships, research projects, and practical ML + MERN implementations — especially projects that involve deploying models to production and building user-facing interfaces.
+I am pursuing my B.Tech in Computer Science and Engineering at Rajasthan Technical University, Kota, with expected graduation in July 2027. I am open to AI/ML engineering and research internships, graduate roles, research collaborations, and funded graduate research opportunities.
 
----
-
-## Contact
-Email: nishita.singh539@gmail.com  
-LinkedIn: www.linkedin.com/in/nishitasingh30
-
+*The projects above include student research, hackathon work, and experimental prototypes; individual repositories describe their evidence, reproducibility, and limitations.*
